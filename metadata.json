@@ -1,0 +1,6 @@
+{
+  "name": "Video Downloader",
+  "description": "Download high quality videos without watermark from YouTube, TikTok, Instagram and more with download history management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
